@@ -14,15 +14,10 @@ cd WhatsaAI
 
 ---
 
-### 🔁 Step 1: Clone the Repository
-Replace `your_repo_link` with the actual GitHub repo URL.
-
+### 📦 Step 1: Install Required System Packages
 ```bash
-git clone your_repo_link .
-ls -a
+pkg install git golang clang make wget pkg-config openssl ndk-sysroot libc++ -y
 ```
-
-Make sure you see files like `main.py`, `main.go`, and `.env`.
 
 ---
 
@@ -34,12 +29,25 @@ termux-setup-storage
 
 ---
 
-### 📦 Step 3: Install Required System Packages
+### 🔁 Step 3: Clone the Repository
+Replace `your_repo_link` with the actual GitHub repo URL.
+
 ```bash
-pkg install git golang clang make wget pkg-config openssl ndk-sysroot libc++ -y
+git clone https://github.com/MyTestLab1729/WhatsGemini.git .
+ls -a
 ```
+Make sure you see files like `main.py`, `main.go`, and `.env`.
 
 ---
+### Step 3.1: Install Python and pip
+```bash
+pkg install python3 -y
+```
+### Step3.2: Install pip
+```bash
+pkg install python3-pip -y
+```
+
 
 ### 🐍 Step 4: Install Python Dependencies
 ```bash
@@ -125,6 +133,3 @@ nohup python3 main.py &
 Keep it running, explore, and feel free to contribute or customize further.
 
 ---
-```
-
-Let me know if you'd like a PDF version, embedded images, or to auto-generate this directly in a GitHub repo!
